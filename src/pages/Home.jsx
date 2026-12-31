@@ -346,7 +346,7 @@ export default function Home() {
   const totalProjects = projects.length;
   const microservices =
     projects.find((p) => p.id === "yieldmind")?.details?.length || 0;
-  const leetcode = "50+";
+  const leetcode = "135+";
 
   return (
     <div ref={pageRef} className="relative min-h-screen overflow-hidden">
