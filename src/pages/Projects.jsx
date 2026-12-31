@@ -128,7 +128,7 @@ export default function Projects() {
                   <div className="text-xs text-gray-400">Microservices</div>
                 </div>
                 <div>
-                  <div className="text-2xl font-bold text-violet-400">50+</div>
+                  <div className="text-2xl font-bold text-violet-400">135+</div>
                   <div className="text-xs text-gray-400">LeetCode</div>
                 </div>
               </div>
