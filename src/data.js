@@ -7,9 +7,9 @@ export const profile = {
     "I got into software because I liked seeing things work. That's stayed true — from a DeFi platform with eight microservices to a document vault that verifies files on-chain, I build things that run, not just things that look finished in a screenshot.",
   location: "Jaipur, India",
   tagline3:
-    "I'm a third-year CS student who'd rather ship something real than talk about it — three of my projects are live right now, not just on GitHub. I work across the stack: React and Node on one end, Solidity and Sepolia on the other, with AI wired in wherever it earns its place.",
+    "I'm a final-year CS student (graduating in 2027) who'd rather ship something real than talk about it — three of my projects are live right now, not just on GitHub. I work across the stack: React and Node on one end, Solidity and Sepolia on the other, with AI wired in wherever it earns its place.",
   education:
-    "B.Tech Computer Science, JECRC University — 3rd year, CGPA 8.2/10",
+    "B.Tech Computer Science, JECRC University — final year (graduating in 2027), CGPA 8.2/10",
   email: "vinayagarwal302@gmail.com",
   linkedin: "https://linkedin.com/in/vinay-agarwal27",
   github: "https://github.com/vinay27112",
@@ -734,7 +734,7 @@ export const skills = {
 };
 
 export const achievements = [
-  "Solved 50+ problems on LeetCode; active GitHub with 5+ repositories and consistent contribution history.",
+  "Solved 135+ problems on LeetCode; active GitHub with 5+ repositories and consistent contribution history.",
   "Built and deployed production-grade microservice architectures, REST APIs, and DeFi/Web3 systems as self-directed projects.",
   "be10x — AI Tools & ChatGPT Workshop (Sep 2025): AI-assisted presentation creation, data analysis, and code/debug workflows.",
   "SpringPad — Stock Market Using AI Workshop (Aug 2025): AI-based industry/stock analysis, trade setup identification, and automated trading strategies.",
