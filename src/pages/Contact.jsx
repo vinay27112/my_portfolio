@@ -108,7 +108,7 @@ export default function Contact() {
           </h1>
           <p className="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto mt-3 leading-relaxed"></p>
           <p className="text-gray-400 text-sm max-w-xl mx-auto mt-2">
-            Based in Jaipur, India · 3rd year B.Tech CSE · Available for
+            Based in Jaipur, India · Final-year B.Tech CSE (2027) · Available for
             opportunities
           </p>
         </div>
